@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cug_mc | Survival 1.21.5</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+url("https://images.unsplash.com/photo-1627856013091-fed6e4e30025?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.logo{
+width:170px;
+border-radius:20px;
+margin-bottom:20px;
+box-shadow:0 0 25px red;
+}
+
+h1{
+font-size:60px;
+color:#ff3030;
+}
+
+p{
+margin:15px;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+margin:10px;
+background:#ff2020;
+color:white;
+text-decoration:none;
+border-radius:10px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#c40000;
+transform:scale(1.05);
+}
+
+.info{
+padding:70px;
+text-align:center;
+}
+
+.card{
+background:#1d1d1d;
+padding:25px;
+margin:20px auto;
+max-width:900px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(255,0,0,.3);
+}
+
+footer{
+padding:20px;
+text-align:center;
+background:#000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div>
+
+<img src="logo.png" class="logo">
+
+<h1>Cug_mc</h1>
+
+<p>Server Survival Minecraft 1.21.5</p>
+
+<a class="btn" onclick="copyIP()">📋 Copy IP</a>
+
+<a class="btn" href="https://discord.gg/DsFvByNh7" target="_blank">💬 Discord</a>
+
+</div>
+
+</header>
+
+<section class="info">
+
+<div class="card">
+
+<h2>Thông tin Server</h2>
+
+<br>
+
+<h3>IP</h3>
+
+<p>Cug_mc.aternos.me:18085</p>
+
+<h3>Phiên bản</h3>
+
+<p>1.21.5</p>
+
+<h3>Chế độ</h3>
+
+<p>Survival</p>
+
+</div>
+
+<div class="card">
+
+<h2>Tính năng</h2>
+
+<br>
+
+<p>✔ Survival</p>
+
+<p>✔ Event</p>
+
+<p>✔ Donate</p>
+
+<p>✔ Discord</p>
+
+<p>✔ Cập nhật thường xuyên</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Cug_mc Server
+
+</footer>
+
+<script>
+
+function copyIP(){
+
+navigator.clipboard.writeText("Cug_mc.aternos.me:18085");
+
+alert("Đã copy IP!");
+
+}
+
+</script>
+
+</body>
+</html>
